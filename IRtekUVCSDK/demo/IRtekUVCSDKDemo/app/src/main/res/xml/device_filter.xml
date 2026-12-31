@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 插入匹配设备时，系统「选择应用」列表才会出现本软件。属性为十进制 VID/PID。 -->
+    <!-- 热像设备 VID_0603 PID_8622 -->
+    <usb-device vendor-id="1539" product-id="34322"/>
+    <!-- 声像设备 VID_03FD PID_0100（REV/MI 接口信息不参与匹配） -->
+    <usb-device vendor-id="1021" product-id="256"/>
+    <!-- 若接入新设备未弹授权：把该设备 VID/PID 换算为十进制后在此追加一行，
+         或改用通配 <usb-device/>（匹配所有 USB 设备，任何 U 盘插入都会弹本应用）。 -->
+</resources>
